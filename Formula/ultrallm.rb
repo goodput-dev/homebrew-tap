@@ -4,28 +4,28 @@
 class Ultrallm < Formula
   desc "Open-source, OpenAI-compatible LLM gateway (LiteLLM proxy alternative) in Rust"
   homepage "https://ultrallm.goodput.dev"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.1.0/ultrallm-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1c4f51a2049edf8555fc32e88c76e81131b682fe4bd6ed16e0dd4e9d3597b529"
+      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.2.0/ultrallm-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d225a84cbd434414ebec52a508ae21de3731ee84074486f26ed516c3bde7546e"
     end
     on_intel do
-      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.1.0/ultrallm-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6e7efb21acc68017171e9318046d92eb56587c2b9236e879c59cb1624966fc0f"
+      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.2.0/ultrallm-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0a3467698bb29280f1d1558f54ed2204de9cf7b7f269169fca3181c98a5cd8c3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.1.0/ultrallm-v0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3153bdcf8383fc37daca78bfa4136fe36fe7a96e15a79420632d1d9c11810f92"
+      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.2.0/ultrallm-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9d2910e25ba7a40c92b7884de79d6d0b1d62f5fd9852bbefea85f715da6eea65"
     end
     on_intel do
-      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.1.0/ultrallm-v0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "780e68dfa4d16790f7671019c1a6927a2eda1d3e2537b9b1009546729fa2105c"
+      url "https://github.com/goodput-dev/ultrallm/releases/download/v0.2.0/ultrallm-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9f3fdaee1b5eb47f8b0ca6aeab110c97af199dd10212697631c182c4299de8e5"
     end
   end
 
