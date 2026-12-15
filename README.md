@@ -13,5 +13,6 @@ Each formula installs a prebuilt binary from the tool's GitHub release (macOS ar
 | `lmstore` | Traces, evals and coding-agent telemetry store |
 | `simllm` | Deterministic fake LLM provider and traffic/bench tool |
 | `route-switch` | Prompt-optimising LLM router |
+| `lmdistill` | Capture LLM traffic, find tasks to distil, train students on hosted APIs |
 
-Formulae for lmdistill and the `goodput` CLI will be added when their first releases are published.
+A formula for the `goodput` CLI will be added with its first release.
