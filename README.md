@@ -1,5 +1,7 @@
 # Goodput Homebrew tap
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 ```sh
 brew tap goodput-dev/tap
 brew install goodput-dev/tap/<tool>
@@ -16,3 +18,7 @@ Each formula installs a prebuilt binary from the tool's GitHub release (macOS ar
 | `lmdistill` | Capture LLM traffic, find tasks to distil, train students on hosted APIs |
 
 A formula for the `goodput` CLI will be added with its first release.
+
+## Licence
+
+The formulae in this tap are released under the [MIT License](LICENSE). Each tool keeps its own licence.
